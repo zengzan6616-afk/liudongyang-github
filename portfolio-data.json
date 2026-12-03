@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "updatedAt": 0,
+  "_syncId": "liudongyang-initial-v1",
+  "fields": {},
+  "hero": [],
+  "tiles": [],
+  "brands": [],
+  "categories": [
+    {
+      "id": "all",
+      "title": {
+        "zh": "全部",
+        "en": "All"
+      }
+    },
+    {
+      "id": "main",
+      "title": {
+        "zh": "主图",
+        "en": "Main Images"
+      }
+    },
+    {
+      "id": "sub",
+      "title": {
+        "zh": "副图",
+        "en": "Secondary Images"
+      }
+    },
+    {
+      "id": "aplus",
+      "title": {
+        "zh": "A+ 页面",
+        "en": "A+ Content"
+      }
+    },
+    {
+      "id": "store",
+      "title": {
+        "zh": "品牌店铺",
+        "en": "Brand Stores"
+      }
+    },
+    {
+      "id": "ad",
+      "title": {
+        "zh": "广告 Banner",
+        "en": "Banners"
+      }
+    }
+  ]
+}
