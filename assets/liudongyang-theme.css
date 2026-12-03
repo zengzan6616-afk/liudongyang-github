@@ -31,6 +31,10 @@ body::before { opacity: .025; }
 .edit .hero-image-action { color: var(--fg); background: #fff8edeb; border-color: #e8baa3; }
 .cap, .gcap { color: #fffaf4; }
 .cap small, .gcap small { color: #ffd5a5; }
+.more-btn {
+  background: radial-gradient(ellipse at 50% 82%, #ffd7b94d, transparent 60%),
+    linear-gradient(to bottom, #fffaf500, #fff4e9 74%, #fff3e7);
+}
 .more-kicker, .more-btn:hover .more-kicker { color: var(--mut); }
 .more-label, .more-btn:hover .more-label, .more-btn:focus-visible .more-label { color: var(--fg); }
 .more-btn::after { background: radial-gradient(42% 28% at 50% 72%,#f475381c,transparent 72%); }
