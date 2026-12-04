@@ -213,7 +213,7 @@ body::before{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;op
 .lb{position:absolute;left:0;top:0;width:100%;z-index:80;display:flex;align-items:center;justify-content:center;background:transparent;isolation:isolate;touch-action:pinch-zoom}
 .lb::before{content:"";position:absolute;inset:0;background:rgba(5,5,6,.8);opacity:0;transition:opacity .7s cubic-bezier(.2,.8,.2,1);pointer-events:none;will-change:opacity;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
 .lb.in::before{opacity:1}
-.lb.out::before{transition-duration:.16s}
+.lb.out::before{transition-duration:.1s}
 .lb.out{z-index:40;pointer-events:none;touch-action:auto}
 .lb.gallery-view{inset:0 24px 0 0;width:auto;overflow:hidden;contain:paint}
 .lb.gallery-view .lbc{max-width:100%;max-height:100%}
@@ -245,6 +245,7 @@ body:has(.lb.work-view) .ring.v{width:60px;height:60px;margin:-30px;background:r
 .lb.touch-preview.in{opacity:1}
 .lb.touch-preview.out{z-index:80}
 .lb.touch-preview::before{opacity:1;transition:none}
+.lb.touch-preview.out::before{opacity:0;transition:opacity .1s ease-out}
 .lb.touch-preview .lbc{transform:scale(.78);transition:transform .36s ease-in-out}
 .lb.touch-preview.in .lbc{transform:scale(1)}
 .lb.out .lb-close{opacity:0;pointer-events:none}
